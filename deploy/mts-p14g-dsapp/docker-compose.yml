@@ -1,0 +1,66 @@
+name: mts-p14g-dsapp
+
+services:
+  mts-p14g-dsapp:
+    image: mts-p14g-dsapp:${APP_VERSION:-latest}
+    container_name: mts-p14g-dsapp
+    build:
+      context: ../..
+      dockerfile: deploy/mts-p14g-dsapp/Dockerfile
+      args:
+        GIT_SHA: ${GIT_SHA:-local}
+        APP_VERSION: ${APP_VERSION:-v1.0.0-mts-p14g-dsapp}
+    ports:
+      - "${HTTP_PORT:-8080}:80"
+      - "${HTTPS_PORT:-8443}:443"
+    environment:
+      APPSMITH_INSTANCE_NAME: ${APPSMITH_INSTANCE_NAME:-MTS | P14G DSAPP}
+      APPSMITH_BASE_URL: ${APPSMITH_BASE_URL:-https://p14g-dsapp.lavn.qzz.io}
+      APPSMITH_MAIL_SUPPORT: ${APPSMITH_MAIL_SUPPORT:-p14g@mtsc.vn}
+      APPSMITH_REPLY_TO: ${APPSMITH_REPLY_TO:-p14g@mtsc.vn}
+      APPSMITH_ADMIN_EMAILS: ${APPSMITH_ADMIN_EMAILS:-p14g@mtsc.vn}
+      APPSMITH_ENCRYPTION_PASSWORD: ${APPSMITH_ENCRYPTION_PASSWORD:?Set APPSMITH_ENCRYPTION_PASSWORD in .env}
+      APPSMITH_ENCRYPTION_SALT: ${APPSMITH_ENCRYPTION_SALT:?Set APPSMITH_ENCRYPTION_SALT in .env}
+      APPSMITH_DISABLE_TELEMETRY: ${APPSMITH_DISABLE_TELEMETRY:-true}
+      APPSMITH_DISABLE_INTERCOM: ${APPSMITH_DISABLE_INTERCOM:-true}
+      APPSMITH_DISABLE_BETTERBUGS: ${APPSMITH_DISABLE_BETTERBUGS:-true}
+      # Optional SMTP settings (can also be configured in Admin Settings UI)
+      APPSMITH_MAIL_ENABLED: ${APPSMITH_MAIL_ENABLED:-false}
+      APPSMITH_MAIL_FROM: ${APPSMITH_MAIL_FROM:-p14g@mtsc.vn}
+      APPSMITH_MAIL_HOST: ${APPSMITH_MAIL_HOST:-}
+      APPSMITH_MAIL_PORT: ${APPSMITH_MAIL_PORT:-587}
+      APPSMITH_MAIL_USERNAME: ${APPSMITH_MAIL_USERNAME:-}
+      APPSMITH_MAIL_PASSWORD: ${APPSMITH_MAIL_PASSWORD:-}
+      APPSMITH_MAIL_SMTP_AUTH: ${APPSMITH_MAIL_SMTP_AUTH:-true}
+      APPSMITH_MAIL_SMTP_TLS_ENABLED: ${APPSMITH_MAIL_SMTP_TLS_ENABLED:-true}
+      # Optional custom domain (when using direct TLS / Let's Encrypt inside container)
+      APPSMITH_CUSTOM_DOMAIN: ${APPSMITH_CUSTOM_DOMAIN:-}
+    volumes:
+      - ./stacks:/appsmith-stacks
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "/opt/appsmith/healthcheck.sh"]
+      interval: 15s
+      timeout: 15s
+      retries: 10
+      start_period: 60s
+    networks:
+      - mts-net
+
+  # Optional: Cloudflare Tunnel sidecar for p14g-dsapp.lavn.qzz.io
+  # Enable with: docker compose --profile cloudflare-tunnel up -d
+  cloudflared:
+    image: cloudflare/cloudflared:latest
+    container_name: mts-p14g-dsapp-cloudflared
+    profiles: ["cloudflare-tunnel"]
+    restart: unless-stopped
+    command: tunnel --no-autoupdate run --token ${CLOUDFLARE_TUNNEL_TOKEN:-}
+    depends_on:
+      mts-p14g-dsapp:
+        condition: service_healthy
+    networks:
+      - mts-net
+
+networks:
+  mts-net:
+    driver: bridge
