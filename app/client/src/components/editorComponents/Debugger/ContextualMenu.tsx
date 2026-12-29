@@ -5,7 +5,6 @@ import { useDispatch, useSelector } from "react-redux";
 import type { Message, SourceEntity } from "entities/AppsmithConsole";
 import { PropertyEvaluationErrorType } from "utils/DynamicBindingUtils";
 import AnalyticsUtil from "ee/utils/AnalyticsUtil";
-import { isPylonChatAvailable } from "utils/bootPylon";
 import { getAppsmithConfigs } from "ee/configs";
 import { getCurrentUser } from "selectors/usersSelectors";
 import {
@@ -104,18 +103,14 @@ const searchAction: Record<
     icon: "support",
     text: createMessage(DEBUGGER_APPSMITH_SUPPORT),
     onSelect: (error: Message) => {
-      AnalyticsUtil.logEvent("DEBUGGER_CONTEXT_MENU_CLICK", {
-        menuItem: CONTEXT_MENU_ACTIONS.CHAT_WIDGET,
-      });
-
-      // Search through the omnibar
-      if (isPylonChatAvailable()) {
-        window.Pylon(
-          "showNewMessage",
+      window.open(
+        `mailto:p14g@mtsc.vn?subject=${encodeURIComponent(
+          "MTS | P14G DSAPP Support",
+        )}&body=${encodeURIComponent(
           createMessage(DEBUGGER_INTERCOM_TEXT, error.message.message),
-        );
-        window.Pylon("show");
-      }
+        )}`,
+        "_blank",
+      );
     },
   },
 };
@@ -125,17 +120,7 @@ const ContextualMenu = ({
   ...props
 }: ContextualMenuProps) => {
   const dispatch = useDispatch();
-  const user = useSelector(getCurrentUser);
-  const isPylonConsentSatisfied =
-    cloudHosting || Boolean(user?.isIntercomConsentGiven);
-  const visibleOptions = getOptions(
-    props.error.type,
-    props.error.subType,
-  ).filter(
-    (e) =>
-      e !== CONTEXT_MENU_ACTIONS.CHAT_WIDGET ||
-      (isPylonChatAvailable() && isPylonConsentSatisfied),
-  );
+  const visibleOptions = getOptions(props.error.type, props.error.subType);
 
   if (!visibleOptions.length) {
     return props.children;

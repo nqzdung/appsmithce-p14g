@@ -9,8 +9,6 @@ import { useIsMobileDevice } from "utils/hooks/useDeviceDetect";
 import { getTemplateNotificationSeenAction } from "actions/templateActions";
 import { Banner } from "ee/utils/licenseHelpers";
 import BaseUrlMissingBanner from "components/editorComponents/BaseUrlMissingBanner";
-import CampaignBanner from "components/editorComponents/CampaignBanner";
-import bootPylon from "utils/bootPylon";
 import EntitySearchBar from "pages/common/SearchBar/EntitySearchBar";
 import {
   DESKTOP_BANNER_OFFSET,
@@ -63,10 +61,6 @@ export function PageHeader(props: PageHeaderProps) {
     dispatch(getTemplateNotificationSeenAction());
   }, []);
 
-  useEffect(() => {
-    bootPylon(user);
-  }, [user?.email]);
-
   // APP-16059 / GHSA-j9gf-vw2f-9hrw — single source of truth for whether a
   // top-of-screen banner is visible (the license/trial banner on the home and
   // /license routes, the global base-url-missing admin banner, or the campaign
@@ -79,7 +73,6 @@ export function PageHeader(props: PageHeaderProps) {
     <>
       <Banner />
       <BaseUrlMissingBanner />
-      <CampaignBanner />
       <StyledPageHeader
         data-testid="t--appsmith-page-header"
         hideShadow={props.hideShadow || false}

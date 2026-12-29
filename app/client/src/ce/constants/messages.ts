@@ -10,7 +10,7 @@ function createMessage(format: (...strArgs: any[]) => string, ...args: any[]) {
   For self hosted CE, it displays the string "Appsmith Community v1.10.0".
  */
 export const APPSMITH_DISPLAY_VERSION = (edition: string, version: string) =>
-  `Appsmith ${edition} ${version}`;
+  `MTS | P14G DSAPP ${edition} ${version}`;
 export const INTERCOM_CONSENT_MESSAGE = () =>
   `Can we have your email for better support?`;
 export const YES = () => `Yes`;
@@ -88,10 +88,10 @@ export const SIGNUP_PAGE_LOGIN_LINK_TEXT = () => `Sign in`;
 export const SIGNUP_PAGE_NAME_INPUT_SUBTEXT = () => `How should we call you?`;
 export const SIGNUP_PAGE_SUBMIT_BUTTON_TEXT = () => `Sign up`;
 export const ALREADY_HAVE_AN_ACCOUNT = () => `Already have an account?`;
-export const LOOKING_TO_SELF_HOST = () => "Looking to self-host Appsmith?";
+export const LOOKING_TO_SELF_HOST = () => "Looking to self-host MTS | P14G DSAPP?";
 export const VISIT_OUR_DOCS = () => "Visit our docs";
-export const ALREADY_USING_APPSMITH = () => `Already using Appsmith?`;
-export const USING_APPSMITH = () => `Using Appsmith?`;
+export const ALREADY_USING_APPSMITH = () => `Already using MTS | P14G DSAPP?`;
+export const USING_APPSMITH = () => `Using MTS | P14G DSAPP?`;
 export const YOU_VE_ALREADY_SIGNED_INTO = () => `You've already signed into`;
 export const SIGN_IN_TO_AN_EXISTING_ORGANISATION = () =>
   `Sign in to an existing organisation`;
@@ -133,7 +133,7 @@ export const FORGOT_PASSWORD_NO_EMAIL_SERVICE = () =>
 export const FORGOT_PASSWORD_CONFIGURE_EMAIL_LINK = () =>
   `Configure email service`;
 export const FORGOT_PASSWORD_SUCCESS_TEXT = (email: string) =>
-  `A password reset link has been sent to your email address ${email} registered with Appsmith.`;
+  `A password reset link has been sent to your email address ${email} registered with MTS | P14G DSAPP.`;
 
 export const VERIFICATION_PENDING_TITLE = () => `Check your inbox`;
 export const VERIFICATION_PENDING_BODY = () =>
@@ -168,7 +168,7 @@ export const ERROR_413 = (maxFileSize: number) =>
 export const GENERIC_API_EXECUTION_ERROR = () => `API execution error`;
 export const APPSMITH_HTTP_ERROR_413 = () => `413 CONTENT_TOO_LARGE`;
 export const ERROR_403 = (entity: string, userEmail: string) =>
-  `Sorry, but your account (${userEmail}) does not seem to have the required access to update this ${entity}. Please get in touch with your Appsmith admin to resolve this.`;
+  `Sorry, but your account (${userEmail}) does not seem to have the required access to update this ${entity}. Please get in touch with your MTS | P14G DSAPP admin to resolve this.`;
 export const PAGE_NOT_FOUND_ERROR = () =>
   `The page you’re looking for either does not exist, or cannot be found`;
 export const INVALID_URL_ERROR = () => `Invalid URL`;
@@ -420,7 +420,7 @@ export const GOOGLE_RECAPTCHA_DOMAIN_ERROR = () =>
   `Google reCAPTCHA token generation failed! Please check the allowed domains.`;
 
 export const SERVER_API_TIMEOUT_ERROR = () =>
-  `Appsmith server is taking too long to respond. Please try again after some time`;
+  `MTS | P14G DSAPP server is taking too long to respond. Please try again after some time`;
 export const DEFAULT_ERROR_MESSAGE = () => `There was an unexpected error`;
 export const REMOVE_FILE_TOOL_TIP = () => "Remove Upload";
 export const ERROR_FILE_TOO_LARGE = (fileSize: string) =>
@@ -601,7 +601,7 @@ export const LOCAL_STORAGE_QUOTA_EXCEEDED_MESSAGE = () =>
 export const LOCAL_STORAGE_NO_SPACE_LEFT_ON_DEVICE_MESSAGE = () =>
   "Error saving a key in localStorage. You have run out of disk space";
 export const LOCAL_STORAGE_NOT_SUPPORTED_APP_MIGHT_NOT_WORK_AS_EXPECTED = () =>
-  "LocalStorage is not supported on your device. Some features including the Appsmith store won't work.";
+  "LocalStorage is not supported on your device. Some features including the local store won't work.";
 
 export const OMNIBAR_PLACEHOLDER = () =>
   `Search widgets, queries or create new`;
@@ -621,12 +621,12 @@ export const PAGE_NOT_FOUND_TITLE = () => "404";
 export const PAGE_NOT_FOUND = () => "Page not found";
 export const PAGE_SERVER_TIMEOUT_ERROR_CODE = () => "504";
 export const PAGE_SERVER_TIMEOUT_TITLE = () =>
-  "Appsmith server is taking too long to respond";
+  "MTS | P14G DSAPP server is taking too long to respond";
 export const PAGE_SERVER_TIMEOUT_DESCRIPTION = () =>
   `Please retry after some time`;
 export const PAGE_CLIENT_ERROR_TITLE = () => "Whoops something went wrong!";
 export const PAGE_CLIENT_ERROR_DESCRIPTION = () =>
-  "This is embarrassing, please contact Appsmith support for help";
+  "This is embarrassing, please contact support at p14g@mtsc.vn for help";
 
 export const PAGE_SERVER_UNAVAILABLE_ERROR_CODE = () => "503";
 
@@ -639,7 +639,7 @@ export const PACKAGE_UPGRADING_ACTION_STATUS = (action: string) =>
 // cloudHosting used in EE
 // eslint-disable-next-line @typescript-eslint/no-unused-vars
 export const PAGE_SERVER_UNAVAILABLE_TITLE = (cloudHosting: boolean) =>
-  "Appsmith server unavailable";
+  "MTS | P14G DSAPP server unavailable";
 
 export const PAGE_SERVER_UNAVAILABLE_DESCRIPTION = () =>
   "Please try again later";
@@ -655,7 +655,7 @@ export const PAGE_SERVER_UNAVAILABLE_ERROR_MESSAGES = (
           {
             from: 40,
             to: 56,
-            href: "mailto: support@appsmith.com?subject=Appsmith 503 Server Error",
+            href: "mailto:p14g@mtsc.vn?subject=MTS%20%7C%20P14G%20DSAPP%20503%20Server%20Error",
           },
         ],
         addNewLine: true,
@@ -668,12 +668,12 @@ export const PAGE_SERVER_UNAVAILABLE_ERROR_MESSAGES = (
         addNewLine: true,
       },
       {
-        text: "You can find more information on how to debug and access the logs here",
+        text: "For assistance, please email support at p14g@mtsc.vn",
         links: [
           {
-            from: 66,
-            to: 70,
-            href: "https://docs.appsmith.com/learning-and-resources/how-to-guides/how-to-get-container-logs",
+            from: 40,
+            to: 52,
+            href: "mailto:p14g@mtsc.vn?subject=MTS%20%7C%20P14G%20DSAPP%20503%20Server%20Error",
           },
         ],
         addNewLine: true,
@@ -734,14 +734,14 @@ export const EMPTY_JS_RESPONSE_LAST_HALF = () =>
   "to view response of selected function";
 export const INVALID_EMAIL = () => "Please enter a valid email";
 export const DEBUGGER_INTERCOM_TEXT = (text: string) =>
-  `Hi, \nI'm facing the following error on Appsmith, can you please help? \n\n${text}`;
+  `Hi, \nI'm facing the following error on MTS | P14G DSAPP, can you please help? \n\n${text}`;
 export const DEBUGGER_TRIGGER_ERROR = (propertyName: string) =>
   `Error occurred while evaluating trigger ${propertyName}`;
 
 export const TROUBLESHOOT_ISSUE = () => "Troubleshoot issue";
 export const DEBUGGER_OPEN_DOCUMENTATION = () => "Open documentation";
 export const DEBUGGER_SEARCH_SNIPPET = () => "Browse code snippets";
-export const DEBUGGER_APPSMITH_SUPPORT = () => "Get Appsmith support";
+export const DEBUGGER_APPSMITH_SUPPORT = () => "Contact support (p14g@mtsc.vn)";
 
 //action creator menu
 export const NO_ACTION = () => `No action`;
@@ -1186,13 +1186,13 @@ export const CHANGES_ONLY_USER = () => "Changes since last commit";
 export const CHANGES_MADE_SINCE_LAST_COMMIT = () =>
   "Changes made since last commit";
 export const CHANGES_ONLY_MIGRATION = () =>
-  "Appsmith update changes since last commit";
+  "Platform update changes since last commit";
 export const CHANGES_USER_AND_MIGRATION = () =>
-  "Appsmith update and user changes since last commit";
+  "Platform update and user changes since last commit";
 export const CURRENT_PAGE_DISCARD_WARNING = (page: string) =>
   `Current page (${page}) is in the discard list.`;
 export const DISCARD_MESSAGE = () =>
-  `Some changes may reappear after discarding them, these changes support new features in Appsmith. You can safely commit them to your repository.`;
+  `Some changes may reappear after discarding them, these changes support new features in MTS | P14G DSAPP. You can safely commit them to your repository.`;
 export const REDEPLOY_APP_WARNING = () =>
   "The deployed version of this app may be out of sync with what you see in edit mode. Redeploy to apply the latest state.";
 
@@ -1200,7 +1200,7 @@ export const REDEPLOY_APP_WARNING = () =>
 
 // GIT CHANGE LIST begin
 export const CHANGES_FROM_APPSMITH = () =>
-  "Some changes are platform upgrades from Appsmith.";
+  "Some changes are platform upgrades from MTS | P14G DSAPP.";
 export const TRY_TO_PULL = () =>
   "We will try to pull before pushing your changes.";
 export const NOT_PUSHED_YET = () =>
@@ -1279,19 +1279,19 @@ export const INVALID_DEPLOY_KEY_WARNING = () =>
   "Your current deploy key may be invalid or outdated. Try generating a new key below and adding it to your Git repository.";
 export const AUTOCOMMIT = () => "Auto - commit";
 export const AUTOCOMMIT_MESSAGE = () =>
-  "Enable/disable auto migrations from Appsmith.";
+  "Enable/disable auto migrations from MTS | P14G DSAPP.";
 export const AUTOCOMMIT_ENABLE = () => "Enable auto - commit";
 export const AUTOCOMMIT_DISABLE = () => "Disable auto - commit";
 export const AUTOCOMMIT_CONFIRM_DISABLE_MESSAGE = () =>
-  "Disabling auto-commit may result in uncommitted system changes after an Appsmith instance upgrade, requiring manual handling and potential discrepancies in Git versioning.";
+  "Disabling auto-commit may result in uncommitted system changes after an MTS | P14G DSAPP instance upgrade, requiring manual handling and potential discrepancies in Git versioning.";
 export const AUTOCOMMIT_IN_PROGRESS_MESSAGE = () =>
-  "Auto-committing Appsmith upgrade changes...";
+  "Auto-committing platform upgrade changes...";
 export const AUTOCOMMIT_ENABLED_TOAST = () =>
   "Auto-commit enabled successfully";
 export const AUTOCOMMIT_DISABLED_TOAST = () =>
   "Auto-commit disabled successfully";
 export const NEED_EMPTY_REPO_MESSAGE = () =>
-  "You need an empty repository to connect to Git on Appsmith, please create one on your Git service provider to continue.";
+  "You need an empty repository to connect to Git on MTS | P14G DSAPP, please create one on your Git service provider to continue.";
 export const GIT_IMPORT_WAITING = () =>
   "Please wait while we import the app...";
 export const GIT_CONNECT_WAITING = () =>
@@ -1405,21 +1405,21 @@ export enum ONBOARDING_CHECKLIST_ACTIONS {
 }
 
 export const ONBOARDING_CHECKLIST_BANNER_HEADER = () =>
-  "Amazing work! You’ve explored the basics of Appsmith";
+  "Amazing work! You’ve explored the basics of MTS | P14G DSAPP";
 export const ONBOARDING_CHECKLIST_BANNER_BODY = () =>
   "You can carry on here, or explore the homepage to see how your projects are stored.";
 export const ONBOARDING_CHECKLIST_BANNER_BUTTON = () => "Explore homepage";
 export const ONBOARDING_SKIPPED_FIRST_TIME_USER = () =>
   "Skipped onboarding tour";
-export const ONBOARDING_CHECKLIST_HEADER = () => "👋 Welcome to Appsmith!";
+export const ONBOARDING_CHECKLIST_HEADER = () => "👋 Welcome to MTS | P14G DSAPP!";
 export const ONBOARDING_CHECKLIST_BODY = () =>
-  "Let’s get you started on your first application, explore Appsmith yourself or follow our guide below to discover what Appsmith can do.";
+  "Let’s get you started on your first application, explore MTS | P14G DSAPP yourself or follow our guide below to discover what it can do.";
 export const ONBOARDING_CHECKLIST_COMPLETE_TEXT = () => "complete";
 
 export const SIGNPOSTING_POPUP_SUBTITLE = () =>
   "Here’s what you need to do to build your first app:";
 export const SIGNPOSTING_SUCCESS_POPUP = {
-  title: () => "🎉 Awesome! You’ve explored the basics of Appsmith",
+  title: () => "🎉 Awesome! You’ve explored the basics of MTS | P14G DSAPP",
   subtitle: () =>
     "You can carry on building the app from here on. If you are still not sure, checkout our documentation or try guided tour.",
 };
@@ -1481,11 +1481,11 @@ export const ONBOARDING_CHECKLIST_FOOTER = () =>
   "Not sure where to start? Take the welcome tour";
 
 export const ONBOARDING_TELEMETRY_POPUP = () =>
-  "We only collect usage data to make Appsmith better for everyone. Visit admin settings to toggle this off.";
+  "We only collect usage data to make MTS | P14G DSAPP better for everyone. Visit admin settings to toggle this off.";
 
 //Introduction modal
 export const HOW_APPSMITH_WORKS = () =>
-  "Here’s a quick overview of how Appsmith works. ";
+  "Here’s a quick overview of how MTS | P14G DSAPP works. ";
 export const ONBOARDING_INTRO_CONNECT_YOUR_DATABASE = () =>
   "Connect to your database or APIs";
 export const DRAG_AND_DROP = () =>
@@ -1500,9 +1500,9 @@ export const BUILD_MY_FIRST_APP = () => "Build on my own";
 export const ONBOARDING_INTRO_FOOTER = () =>
   "Let’s start building your first application";
 export const START_TUTORIAL = () => "Start tutorial";
-export const WELCOME_TO_APPSMITH = () => "Welcome to Appsmith!";
+export const WELCOME_TO_APPSMITH = () => "Welcome to MTS | P14G DSAPP!";
 export const QUERY_YOUR_DATABASE = () =>
-  "Query your own database or API inside Appsmith. Write JS to construct dynamic queries.";
+  "Query your own database or API inside MTS | P14G DSAPP. Write JS to construct dynamic queries.";
 export const SIGNPOSTING_INFO_MENU = {
   documentation: () => "Open documentation",
 };
@@ -1580,7 +1580,7 @@ export const WELCOME_FORM_DATA_COLLECTION_BODY = () =>
   "Share anonymous usage data to help improve the product.";
 export const WELCOME_FORM_DATA_COLLECTION_LINK = () => "See what is shared";
 export const WELCOME_FORM_DATA_COLLECTION_LABEL_ENABLE = () =>
-  "Share data & make Appsmith better!";
+  "Share data & make MTS | P14G DSAPP better!";
 export const WELCOME_FORM_DATA_COLLECTION_LABEL_DISABLE = () =>
   "Don't share any data";
 export const WELCOME_FORM_NEWLETTER_HEADER = () => "Stay in touch";
@@ -1605,7 +1605,7 @@ export const DEPLOY_BUTTON_TOOLTIP = () =>
   "Deploy the current version of the application";
 export const REDEPLOY_APP_BUTTON_TOOLTIP = () =>
   "Redeploy needed to sync changes from edit mode";
-export const SHARE_BUTTON_TOOLTIP = () => "Invite your team to Appsmith";
+export const SHARE_BUTTON_TOOLTIP = () => "Invite your team to MTS | P14G DSAPP";
 export const SHARE_BUTTON_TOOLTIP_WITH_USER = (length: number) => () =>
   `Shared with ${length} other`;
 export const DEBUGGER_TOOLTIP = () => "Open Debugger";
@@ -1639,7 +1639,7 @@ export const RESTART_ERROR_BODY = () =>
 export const RESTART_ERROR_HEADER = () => "Restarting failed";
 export const RETRY_BUTTON = () => "Retry";
 export const INFO_VERSION_MISMATCH_FOUND_RELOAD_REQUEST = () =>
-  "Hey! There is a new version of Appsmith available. Please consider refreshing your window.";
+  "Hey! There is a new version of MTS | P14G DSAPP available. Please consider refreshing your window.";
 export const TEST_EMAIL_SUCCESS = (email: string) => () =>
   `Test email sent, please check the inbox of ${email}`;
 export const TEST_EMAIL_SUCCESS_TROUBLESHOOT = () => "Troubleshoot";
@@ -1651,7 +1651,7 @@ export const DISCONNECT_AUTH_ERROR = () =>
   "Cannot disconnect the only connected authentication method.";
 export const MANDATORY_FIELDS_ERROR = () => "Mandatory fields cannot be empty";
 export const FORM_LOGIN_DESC = () =>
-  "Enable your organization to sign in with Appsmith Form.";
+  "Enable your organization to sign in with Form login.";
 export const GOOGLE_AUTH_DESC = () =>
   "Enable your organization to sign in with Google (OAuth 2.0) single sign-on (SSO).";
 export const GITHUB_AUTH_DESC = () =>
@@ -1742,7 +1742,7 @@ export const WELCOME_FORM_NON_SUPER_USER_ROLE_DROPDOWN = () =>
   "Tell us about your primary skillset";
 export const WELCOME_FORM_NON_SUPER_USER_ROLE = () => "Role";
 export const WELCOME_FORM_NON_SUPER_USER_USE_CASE = () =>
-  "What would you like to use Appsmith for?";
+  "What would you like to use MTS | P14G DSAPP for?";
 export const WELCOME_FORM_NON_SUPER_USER_PROFICIENCY_LEVEL = () =>
   "What is your general development proficiency?";
 export const WELCOME_FORM_FULL_NAME = () => "What’s your full name?";
@@ -1783,7 +1783,7 @@ export const DISABLE_PREPARED_STATEMENT_CONFIRMATION_LEARN_MORE = {
 export const DISABLE_SMART_SUBSTITUTION_CONFIRMATION_HEADING = () =>
   "Security Warning: Disable Smart Substitution?";
 export const DISABLE_SMART_SUBSTITUTION_CONFIRMATION_DESCRIPTION = () =>
-  "Disabling smart substitution removes Appsmith's automatic escaping and validation. This increases the risk of malformed queries and injection vulnerabilities. Only disable if you fully understand the security implications.";
+  "Disabling smart substitution removes automatic escaping and validation. This increases the risk of malformed queries and injection vulnerabilities. Only disable if you fully understand the security implications.";
 export const DISABLE_SMART_SUBSTITUTION_CONFIRMATION_LEARN_MORE = {
   TEXT: () => "Learn more",
   URL: "https://docs.appsmith.com/connect-data/reference/query-settings#smart-json-substitution",
@@ -1792,7 +1792,7 @@ export const DISABLE_SMART_SUBSTITUTION_CONFIRMATION_LEARN_MORE = {
 export const DISABLE_BSON_SUBSTITUTION_CONFIRMATION_HEADING = () =>
   "Security Warning: Disable Smart BSON Substitution?";
 export const DISABLE_BSON_SUBSTITUTION_CONFIRMATION_DESCRIPTION = () =>
-  "Disabling smart BSON substitution removes Appsmith's automatic escaping and validation before sending commands to MongoDB. This increases the risk of malformed queries and injection vulnerabilities. Only disable if you fully understand the security implications.";
+  "Disabling smart BSON substitution removes automatic escaping and validation before sending commands to MongoDB. This increases the risk of malformed queries and injection vulnerabilities. Only disable if you fully understand the security implications.";
 export const DISABLE_BSON_SUBSTITUTION_CONFIRMATION_LEARN_MORE = {
   TEXT: () => "Learn more",
   URL: "https://docs.appsmith.com/connect-data/reference/query-settings#smart-bson-substitution",
@@ -1961,7 +1961,7 @@ export const DESCRIPTION = () =>
 export const BUTTON_TEXT = () => "Start building";
 // -- Rating --
 export const RATING_TITLE = () =>
-  "Congratulations! You just built your first app in Appsmith.";
+  "Congratulations! You just built your first app in MTS | P14G DSAPP.";
 export const RATING_DESCRIPTION = () =>
   "You can now invite others to this application.";
 export const RATING_TEXT = () => "Rate your experience";
@@ -2164,7 +2164,7 @@ export const GENERAL_SETTINGS_APP_URL_EMPTY_VALUE_MESSAGE = () =>
 export const ERROR_IN_DISABLING_STATIC_URL = () =>
   "Error in disabling static URL. Please try again.";
 export const STATIC_URL_DISABLED_SUCCESS = () =>
-  "Static URL disabled. The app has reverted to default Appsmith URLs.";
+  "Static URL disabled. The app has reverted to default MTS | P14G DSAPP URLs.";
 export const STATIC_URL_CHANGE_SUCCESS = () =>
   "App slug updated. All pages now use the new base URL.";
 export const ERROR_IN_FETCHING_APP_SLUG_SUGGESTION = () =>
@@ -2328,7 +2328,7 @@ export const SAVE_AND_RE_AUTHORIZE_BUTTON_TEXT = () => "Save & Re-Authorize";
 export const DISCARD_POPUP_DONT_SAVE_BUTTON_TEXT = () => "Don't save";
 export const GSHEET_AUTHORISED_FILE_IDS_KEY = () => "userAuthorizedSheetIds";
 export const GOOGLE_SHEETS_INFO_BANNER_MESSAGE = () =>
-  "Appsmith will require access to your google drive to access google sheets.";
+  "MTS | P14G DSAPP will require access to your google drive to access google sheets.";
 export const GOOGLE_SHEETS_AUTHORIZE_DATASOURCE = () => "Authorize datasource";
 export const GOOGLE_SHEETS_LEARN_MORE = () => "Learn more";
 export const DATASOURCE_SCHEMA_NOT_AVAILABLE = () => "Schema is not available";
@@ -2351,10 +2351,10 @@ export const GSHEET_SEARCH_PLACEHOLDER = () => "Search for spreadsheet";
 export const CONVERT = () => "Convert layout";
 export const BUILD_RESPONSIVE = () => "Build with auto-layout";
 export const BUILD_RESPONSIVE_TEXT = () =>
-  "Appsmith will convert your application's UI to auto-layout, a new mode designed for building mobile-friendly apps in no time";
+  "MTS | P14G DSAPP will convert your application's UI to auto-layout, a new mode designed for building mobile-friendly apps in no time";
 export const BUILD_FIXED_LAYOUT = () => "Use fixed-layout";
 export const BUILD_FIXED_LAYOUT_TEXT = () =>
-  "Appsmith will convert your application’s UI to fixed layout, the default mode.";
+  "MTS | P14G DSAPP will convert your application’s UI to fixed layout, the default mode.";
 export const USE_SNAPSHOT = () => "Use snapshot";
 export const USE_SNAPSHOT_HEADER = () => "Use snapshot";
 export const DISCARD_SNAPSHOT_HEADER = () => "Discarding a snapshot";
@@ -2378,7 +2378,7 @@ export const CONVERSION_WARNING_TEXT = () =>
   "You might need to manually position some of the widgets your layout contains";
 export const CONVERSION_ERROR_HEADER = () => "Conversion failed";
 export const CONVERSION_ERROR = () =>
-  "Appsmith ran into a critical error while trying to convert to auto-layout";
+  "MTS | P14G DSAPP ran into a critical error while trying to convert to auto-layout";
 export const SEND_REPORT = () => "Send us a report";
 export const CONVERSION_ERROR_TEXT = () => "No changes were made to your app";
 export const DROPDOWN_LABEL_TEXT = () => "Target canvas size";
@@ -2526,7 +2526,7 @@ export const COMMUNITY_TEMPLATES = {
   tabTitle: () => "Showcase",
   cancel: () => "Cancel",
   publishSuccessPage: {
-    title: () => "Live on Appsmith community",
+    title: () => "Live on community",
     description: () =>
       "This application is live on community as a template for users to fork and remix.",
     viewTemplateButton: () => "View template",
@@ -2587,13 +2587,13 @@ export const COMMUNITY_TEMPLATES = {
   },
   modals: {
     unpublishedInfo: {
-      title: () => "Publish to Appsmith community",
+      title: () => "Publish to community",
       description: () =>
-        "Publish this app to Appsmith community for the public to view, fork, and remix.",
+        "Publish this app to community for the public to view, fork, and remix.",
       publishBtn: () => "Start publishing",
     },
     publishedInfo: {
-      title: () => "Live on Appsmith community!",
+      title: () => "Live on community!",
       description: () =>
         "This application is live on community as a template for users to fork and remix.",
       viewTemplate: () => "View template",
@@ -2965,7 +2965,7 @@ export const PREMIUM_DATASOURCES = {
   SCHEDULE_CALL: () => "Schedule a call",
   SUBMIT: () => "Submit",
   SUCCESS_TOAST_MESSAGE: () =>
-    "Thank you! The Appsmith Team will contact you shortly.",
+    "Thank you! The MTS | P14G DSAPP Team (p14g@mtsc.vn) will contact you shortly.",
   FORM_EMAIL: {
     LABEL: () => "Email",
     DESCRIPTION: () =>
@@ -3057,7 +3057,7 @@ export const PENDING_INVITATIONS = () => "Pending invitations";
 export const SUPPORT_DIAGNOSTICS = {
   title: () => "Support",
   subText: () =>
-    "Review the details collected about this instance, then download a ZIP to attach to a support ticket. Nothing is sent to Appsmith automatically.",
+    "Review the details collected about this instance, then download a ZIP to attach to a support ticket. Nothing is sent externally automatically.",
   sectionTitles: {
     INSTANCE: () => "Instance and runtime",
     DEPLOYMENT: () => "Deployment and infrastructure",
@@ -3093,9 +3093,9 @@ export const SUPPORT_DIAGNOSTICS = {
   busy: () => "Another collection is running. Try again in a moment.",
   failed: () => "This section could not be collected.",
   timeout: () => "Collection took longer than 10 seconds.",
-  unknown: () => "Appsmith could not determine this section.",
+  unknown: () => "Could not determine this section.",
   licenseUnknown: () =>
-    "Appsmith could not check your license for this section.",
+    "Could not check status for this section.",
   notSupported: () => "Not available in this edition.",
   notLicensed: () => "Not included in your plan.",
   failedExport: () =>

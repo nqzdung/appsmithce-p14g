@@ -9,7 +9,6 @@ import { getCurrentUser } from "selectors/usersSelectors";
 import { IntercomConsent } from "../HelpButton";
 import classNames from "classnames";
 import { DOCS_BASE_URL } from "constants/ThirdPartyConstants";
-import { isPylonChatAvailable } from "utils/bootPylon";
 const { appVersion, cloudHosting } = getAppsmithConfigs();
 
 interface HelpItem {
@@ -20,24 +19,11 @@ interface HelpItem {
 }
 const HELP_MENU_ITEMS: HelpItem[] = [
   {
-    icon: "book-line",
-    label: "Documentation",
-    link: DOCS_BASE_URL,
-  },
-  {
-    icon: "bug-line",
-    label: "Report a bug",
-    link: "https://github.com/appsmithorg/appsmith/issues/new/choose",
+    icon: "support",
+    label: "Support (p14g@mtsc.vn)",
+    link: "mailto:p14g@mtsc.vn",
   },
 ];
-
-if (isPylonChatAvailable()) {
-  HELP_MENU_ITEMS.push({
-    icon: "chat-help",
-    label: "Chat with us",
-    id: "pylon-trigger",
-  });
-}
 
 const StyledText = styled(Text)`
   font-size: 8px;
@@ -81,21 +67,9 @@ function HelpMenu(props: {
                   kind="secondary"
                   // TODO: Fix this the next time the file is edited
                   // eslint-disable-next-line @typescript-eslint/no-explicit-any
-                  onClick={(e: any) => {
+                  onClick={() => {
                     if (item.link) {
                       window.open(item.link, "_blank");
-                    }
-
-                    if (item.id === "pylon-trigger") {
-                      e?.preventDefault();
-
-                      if (isPylonChatAvailable()) {
-                        if (user?.isIntercomConsentGiven || cloudHosting) {
-                          window.Pylon("show");
-                        } else {
-                          props.setShowIntercomConsent(true);
-                        }
-                      }
                     }
                   }}
                   startIcon={item.icon}

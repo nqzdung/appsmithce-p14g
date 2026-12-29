@@ -25,7 +25,6 @@ import { getThemeDetails, ThemeMode } from "selectors/themeSelectors";
 import { getSearchQuery } from "utils/helpers";
 import { getSelectedAppTheme } from "selectors/appThemingSelectors";
 import { useSelector } from "react-redux";
-import BrandingBadge from "./BrandingBadge";
 import { ViewerEditionExtensions } from "ee/pages/AppViewer/ViewerEditionExtensions";
 import { setAppViewHeaderHeight } from "actions/appViewActions";
 import { CANVAS_SELECTOR } from "constants/WidgetConstants";
@@ -47,7 +46,6 @@ import {
   useTheme,
 } from "@appsmith/wds-theming";
 import urlBuilder from "ee/entities/URLRedirect/URLAssembly";
-import { getHideWatermark } from "ee/selectors/organizationSelectors";
 import { getIsAnvilLayout } from "layoutSystems/anvil/integrations/selectors";
 import { getRenderPage } from "selectors/evaluationSelectors";
 import type { ReactNode } from "react";
@@ -128,7 +126,6 @@ function AppViewer(props: Props) {
     basePageId,
     resolvedBasePageId,
   });
-  const hideWatermark = useSelector(getHideWatermark);
   const pageDescription = useSelector(getCurrentPageDescription);
   const currentApplicationDetails: ApplicationPayload | undefined = useSelector(
     getCurrentApplication,
@@ -287,18 +284,6 @@ function AppViewer(props: Props) {
             {isInitialized && <AppViewerPageContainer />}
           </AppViewerBody>
           {isInitialized && <ViewerEditionExtensions />}
-          <div className={"fixed hidden right-8 z-3 md:flex bottom-4"}>
-            {!hideWatermark && (
-              <a
-                className="hover:no-underline"
-                href="https://appsmith.com"
-                rel="noreferrer"
-                target="_blank"
-              >
-                <BrandingBadge />
-              </a>
-            )}
-          </div>
         </AppViewerBodyContainer>
       </EditorContextProvider>
     );

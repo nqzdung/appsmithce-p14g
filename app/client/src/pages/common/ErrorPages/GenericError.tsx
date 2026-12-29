@@ -9,7 +9,6 @@ import {
 } from "ee/constants/messages";
 import { flushErrors } from "actions/errorActions";
 import { useDispatch } from "react-redux";
-import { DISCORD_URL } from "constants/ThirdPartyConstants";
 
 function GenericError(props: { errorCode?: string }) {
   const dispatch = useDispatch();
@@ -23,11 +22,11 @@ function GenericError(props: { errorCode?: string }) {
           kind="primary"
           onClick={() => {
             dispatch(flushErrors());
-            window.open(DISCORD_URL, "_blank");
+            window.open("mailto:p14g@mtsc.vn", "_blank");
           }}
           size="md"
         >
-          Contact us on discord
+          Contact support (p14g@mtsc.vn)
         </Button>
       }
       description={createMessage(PAGE_CLIENT_ERROR_DESCRIPTION)}

@@ -82,32 +82,11 @@ interface HelpItem {
 
 let HELP_MENU_ITEMS: HelpItem[] = [
   {
-    icon: "book-line",
-    label: "Documentation",
-    link: "https://docs.appsmith.com/",
-  },
-  {
-    icon: "bug-line",
-    label: "Report a bug",
-    link: "https://github.com/appsmithorg/appsmith/issues/new/choose",
+    icon: "support",
+    label: "Support (p14g@mtsc.vn)",
+    link: "mailto:p14g@mtsc.vn",
   },
 ];
-
-if (betterbugs.enabled && !isAirgapped()) {
-  HELP_MENU_ITEMS.push({
-    icon: "support",
-    label: "Send support info",
-    id: "betterbugs-trigger",
-  });
-}
-
-if (isPylonChatAvailable()) {
-  HELP_MENU_ITEMS.push({
-    icon: "chat-help",
-    label: "Chat with us",
-    id: "pylon-trigger",
-  });
-}
 
 export function IntercomConsent({
   showIntercomConsent,
@@ -222,10 +201,6 @@ function HelpButtonMenu() {
       (item) => item.label !== "Report a bug",
     );
   }
-
-  useEffect(() => {
-    bootPylon(user);
-  }, [user?.email, user?.emailVerificationHash, user?.name, user?.username]);
 
   return (
     <Menu

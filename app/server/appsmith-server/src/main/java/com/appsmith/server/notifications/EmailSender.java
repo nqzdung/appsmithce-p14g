@@ -121,9 +121,9 @@ public class EmailSender {
 
     private InternetAddress makeReplyTo() {
         try {
-            return new InternetAddress(this.emailConfig.getReplyTo(), "Appsmith");
+            return new InternetAddress(this.emailConfig.getReplyTo(), "MTS | P14G DSAPP");
         } catch (UnsupportedEncodingException e) {
-            log.error("Encoding error creating Appsmith reply to address.", e);
+            log.error("Encoding error creating MTS | P14G DSAPP reply to address.", e);
             return null;
         }
     }

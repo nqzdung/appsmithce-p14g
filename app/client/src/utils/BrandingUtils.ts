@@ -9,7 +9,6 @@ import {
   ADMIN_BRANDING_FAVICON_DIMENSION_ERROR,
 } from "ee/constants/messages";
 import { toast } from "@appsmith/ads";
-import { ASSETS_CDN_URL } from "constants/ThirdPartyConstants";
 import { getAssetUrl } from "ee/utils/airgapHelpers";
 import { LightModeTheme } from "@appsmith/wds-theming";
 
@@ -18,7 +17,7 @@ export const LOGO_IMAGE_TYPES = ["image/jpeg", "image/png", "image/svg+xml"];
 
 const FAVICON_MAX_WIDTH = 48;
 const FAVICON_MAX_HEIGHT = 48;
-const DEFAULT_BRANDING_PRIMARY_COLOR = "#E15615";
+const DEFAULT_BRANDING_PRIMARY_COLOR = "#1D4ED8";
 
 export const APPSMITH_BRAND_PRIMARY_COLOR =
   getComputedStyle(document.documentElement).getPropertyValue(
@@ -26,10 +25,10 @@ export const APPSMITH_BRAND_PRIMARY_COLOR =
   ) || DEFAULT_BRANDING_PRIMARY_COLOR;
 export const APPSMITH_BRAND_BG_COLOR = "#F1F5F9";
 export const APPSMITH_BRAND_FAVICON_URL = getAssetUrl(
-  `${ASSETS_CDN_URL}/appsmith-favicon-orange.ico`,
+  "/static/img/favicon-orange.ico",
 );
 export const APPSMITH_BRAND_LOGO_URL = getAssetUrl(
-  `${ASSETS_CDN_URL}/appsmith-logo-no-margin.png`,
+  "/static/img/appsmith-logo.svg",
 );
 
 /**

@@ -23,7 +23,6 @@ import type { ThemeProp } from "WidgetProvider/types";
 import { toast } from "@appsmith/ads";
 import { DOCS_AI_BASE_URL, DOCS_BASE_URL } from "constants/ThirdPartyConstants";
 import { getAppsmithConfigs } from "ee/configs";
-import { isPylonChatAvailable } from "utils/bootPylon";
 import { getCurrentUser } from "selectors/usersSelectors";
 import { getIsAiAgentApp } from "ee/selectors/aiAgentSelectors";
 
@@ -152,33 +151,11 @@ export const useNavigationMenuData = ({
           isVisible: !disableHelpIcon,
           children: [
             {
-              text: "Documentation",
-              onClick: () =>
-                openExternalLink(isAgentApp ? DOCS_AI_BASE_URL : DOCS_BASE_URL),
+              text: "Support (p14g@mtsc.vn)",
+              onClick: () => openExternalLink("mailto:p14g@mtsc.vn"),
               type: MenuTypes.MENU,
               isVisible: true,
-              startIcon: "book-line",
-            },
-            {
-              text: "Report a bug",
-              onClick: () =>
-                openExternalLink(
-                  "https://github.com/appsmithorg/appsmith/issues/new/choose",
-                ),
-              type: MenuTypes.MENU,
-              isVisible: !isAgentApp,
-              startIcon: "bug-line",
-            },
-            {
-              startIcon: "chat-help",
-              text: "Chat with us",
-              onClick: () => {
-                if (cloudHosting || isIntercomConsentGiven) {
-                  window.Pylon("show");
-                }
-              },
-              type: MenuTypes.MENU,
-              isVisible: isPylonChatAvailable(),
+              startIcon: "support",
             },
           ],
         },

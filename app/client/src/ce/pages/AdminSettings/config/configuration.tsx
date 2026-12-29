@@ -103,7 +103,7 @@ export const APPSMITH_ALLOWED_FRAME_ANCESTORS_SETTING: Setting = {
         badge: "Not recommended",
         tooltip: {
           icon: "question-line",
-          text: "Lets all domains, including malicious ones, embed your Appsmith apps. ",
+          text: "Lets all domains, including malicious ones, embed your MTS | P14G DSAPP apps. ",
           linkText: "Find out why it's risky",
           link: "https://docs.appsmith.com/getting-started/setup/instance-configuration/frame-ancestors#why-should-i-control-this",
         },
@@ -169,7 +169,6 @@ export const config: AdminConfigType = {
     APPSMITH_DB_CONNECTION_INFO,
     APPSMITH_REDIS_CONNECTION_INFO,
     APPSMITH_BASE_URL,
-    APPSMITH_POOL_SIZE_CONFIG,
     APPSMITH_ALLOWED_FRAME_ANCESTORS_SETTING,
   ],
 };

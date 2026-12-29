@@ -1,6 +1,8 @@
 .DS_Store
 *.iml
 .env
+deploy/mts-p14g-dsapp/.env
+deploy/mts-p14g-dsapp/stacks/
 
 stacks
 /deploy/docker/fs/opt/appsmith/info.json

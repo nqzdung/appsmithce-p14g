@@ -20,7 +20,6 @@ import {
 import { getAppsmithConfigs } from "ee/configs";
 import { howMuchTimeBeforeText } from "utils/helpers";
 import { getOrganizationPermissions } from "ee/selectors/organizationSelectors";
-import { DISCORD_URL } from "constants/ThirdPartyConstants";
 import { useFeatureFlag } from "utils/hooks/useFeatureFlag";
 import { FEATURE_FLAG } from "ee/entities/FeatureFlag";
 import { getAdminSettingsPath } from "ee/utils/BusinessFeatures/adminSettingsHelpers";
@@ -137,18 +136,11 @@ export default function MobileSideBar(props: MobileSideBarProps) {
       {!disableHelpIcon && (
         <Section>
           <StyledMenuItem
-            icon="discord"
+            icon="help"
             onSelect={() => {
-              window.open(DISCORD_URL, "_blank");
+              window.open("mailto:p14g@mtsc.vn", "_blank");
             }}
-            text={"Join our discord"}
-          />
-          <StyledMenuItem
-            icon="book"
-            onSelect={() => {
-              window.open("https://docs.appsmith.com/", "_blank");
-            }}
-            text={createMessage(DOCUMENTATION)}
+            text={"Support (p14g@mtsc.vn)"}
           />
         </Section>
       )}

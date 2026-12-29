@@ -11,13 +11,13 @@ const StyledLoader = styled.div`
   .line {
     position: absolute;
     opacity: 0.4;
-    background: #d36500;
+    background: #1D4ED8;
     width: 150%;
     height: 4px;
   }
   .subline {
     position: absolute;
-    background: #d36500;
+    background: #1D4ED8;
     height: 4px;
   }
   .inc {

@@ -319,8 +319,6 @@ export const OidcAuthCallout: AuthMethodType = {
 };
 
 const AuthMethods = [
-  OidcAuthCallout,
-  SamlAuthCallout,
   GoogleAuthCallout,
   GithubAuthCallout,
   FormAuthCallout,

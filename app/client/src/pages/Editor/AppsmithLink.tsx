@@ -51,10 +51,12 @@ export const AppsmithLink = () => {
     <Tooltip content={createMessage(LOGO_TOOLTIP)} placement="bottomLeft">
       <StyledLink onClick={handleOnClick}>
         <img
-          alt="Appsmith logo"
+          alt="MTS | P14G DSAPP logo"
           className="t--appsmith-logo"
           src={
             organizationConfig.brandFaviconUrl &&
+            organizationConfig.brandFaviconUrl !==
+              "/static/img/favicon-orange.ico" &&
             organizationConfig.brandFaviconUrl !==
               "https://assets.appsmith.com/appsmith-favicon-orange.ico"
               ? organizationConfig.brandFaviconUrl

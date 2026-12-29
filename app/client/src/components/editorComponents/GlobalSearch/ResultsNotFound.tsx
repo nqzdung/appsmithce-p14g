@@ -6,7 +6,6 @@ import { getTypographyByKey } from "@appsmith/ads-old";
 import AnalyticsUtil from "ee/utils/AnalyticsUtil";
 import { isAirgapped } from "ee/utils/airgapHelpers";
 import { importSvg } from "@appsmith/ads-old";
-import { DISCORD_URL } from "constants/ThirdPartyConstants";
 
 const DiscordIcon = importSvg(
   async () => import("assets/icons/help/discord.svg"),
@@ -57,16 +56,14 @@ function ResultsNotFound() {
       <div className="no-data-title">{NO_SEARCH_DATA_TEXT()}</div>
       {!isAirgappedInstance && (
         <span className="discord">
-          🤖 Join our{"  "}
+          Contact{" "}
           <span
             className="discord-link"
             onClick={() => {
-              window.open(DISCORD_URL, "_blank");
-              AnalyticsUtil.logEvent("DISCORD_LINK_CLICK");
+              window.open("mailto:p14g@mtsc.vn", "_blank");
             }}
           >
-            <StyledDiscordIcon color="red" height={22} width={24} />
-            Discord Server
+            p14g@mtsc.vn
           </span>{" "}
           for more help.
         </span>

@@ -9,7 +9,6 @@ import {
   PAGE_CLIENT_ERROR_DESCRIPTION,
   PAGE_CLIENT_ERROR_TITLE,
 } from "ee/constants/messages";
-import { DISCORD_URL } from "constants/ThirdPartyConstants";
 
 function ClientError() {
   const dispatch = useDispatch();
@@ -23,11 +22,11 @@ function ClientError() {
           kind="primary"
           onClick={() => {
             dispatch(flushErrors());
-            window.open(DISCORD_URL, "_blank");
+            window.open("mailto:p14g@mtsc.vn", "_blank");
           }}
           size="md"
         >
-          Contact us on discord
+          Contact support (p14g@mtsc.vn)
         </Button>
       }
       description={createMessage(PAGE_CLIENT_ERROR_DESCRIPTION)}

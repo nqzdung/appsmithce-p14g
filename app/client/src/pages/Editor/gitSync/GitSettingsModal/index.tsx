@@ -61,11 +61,6 @@ function GitSettingsModal() {
       });
     }
 
-    menuOptions.push({
-      key: GitSettingsTab.CD,
-      title: createMessage(CONTINUOUS_DELIVERY),
-    });
-
     return menuOptions;
   }, [showBranchTab]);
 

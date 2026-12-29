@@ -56,7 +56,6 @@ import useBrandingTheme from "utils/hooks/useBrandingTheme";
 import RouteChangeListener from "RouteChangeListener";
 import { initCurrentPage } from "../actions/initActions";
 import Walkthrough from "components/featureWalkthrough";
-import ProductAlertBanner from "components/editorComponents/ProductAlertBanner";
 import { getAdminSettingsPath } from "ee/utils/BusinessFeatures/adminSettingsHelpers";
 import { useFeatureFlag } from "utils/hooks/useFeatureFlag";
 import { FEATURE_FLAG } from "ee/entities/FeatureFlag";
@@ -192,7 +191,6 @@ export default function AppRouter() {
               <AppHeader />
               <Routes />
             </Walkthrough>
-            <ProductAlertBanner />
           </>
         )}
       </Suspense>

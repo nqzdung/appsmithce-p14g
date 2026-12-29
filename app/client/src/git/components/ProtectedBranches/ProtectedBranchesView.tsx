@@ -154,18 +154,6 @@ function ProtectedBranchesView({
             {createMessage(LEARN_MORE)}
           </StyledLink>
         </SectionDesc>
-        {!isProtectedBranchesLicensed && (
-          <SectionDesc kind="body-m" renderAs="p">
-            To protect multiple branches, try{" "}
-            <StyledLink
-              kind="primary"
-              target="_blank"
-              to={enterprisePricingUrl}
-            >
-              {createMessage(APPSMITH_ENTERPRISE)}
-            </StyledLink>
-          </SectionDesc>
-        )}
       </HeadContainer>
       <BodyContainer>
         <StyledSelect

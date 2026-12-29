@@ -2,7 +2,7 @@ import _ from "lodash";
 
 // eslint-disable-next-line @typescript-eslint/no-unused-vars
 export const getHtmlPageTitle = (instanceName: string) => {
-  return "Appsmith";
+  return "MTS | P14G DSAPP";
 };
 
 export const isCEMode = () => {
@@ -14,7 +14,7 @@ export const getPageTitle = (
   // eslint-disable-next-line @typescript-eslint/no-unused-vars
   titleSuffix?: string,
 ) => {
-  return `${displayName ? `${displayName} | ` : ""}Appsmith`;
+  return `${displayName ? `${displayName} | ` : ""}MTS | P14G DSAPP`;
 };
 
 // TODO: Remove this function once we have a better way to handle this
