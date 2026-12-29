@@ -16,8 +16,6 @@ import {
   NO_LOGS,
 } from "ee/constants/messages";
 import { useDispatch, useSelector } from "react-redux";
-import { getCurrentUser } from "selectors/usersSelectors";
-import bootPylon from "utils/bootPylon";
 import type { Theme } from "constants/DefaultTheme";
 import { thinScrollbar } from "constants/DefaultTheme";
 import type { IconName } from "@blueprintjs/core";
@@ -82,12 +80,6 @@ function DebuggerLogs(props: Props) {
     () => LOGS_FILTER_OPTIONS(theme).find((option) => option.value === filter),
     [filter, theme],
   );
-  const currentUser = useSelector(getCurrentUser);
-
-  useEffect(() => {
-    bootPylon(currentUser);
-  }, [currentUser?.email]);
-
   const handleScroll = (e: Event) => {
     if ((e.target as HTMLDivElement).scrollTop === 0) {
       next();

@@ -48,8 +48,5 @@ export const config: AdminConfigType = {
   title: "General",
   subText: "Set your organisational general settings",
   canSave: true,
-  settings: [
-    APPSMITH_DISABLE_TELEMETRY_SETTING,
-    APPSMITH_HIDE_WATERMARK_SETTING,
-  ],
+  settings: [APPSMITH_DISABLE_TELEMETRY_SETTING],
 } as AdminConfigType;

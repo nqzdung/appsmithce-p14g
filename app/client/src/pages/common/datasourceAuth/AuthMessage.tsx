@@ -18,7 +18,6 @@ import {
   GOOGLE_SHEETS_ASK_FOR_SUPPORT,
   DATASOURCE_INTERCOM_TEXT,
 } from "ee/constants/messages";
-import { isPylonChatAvailable } from "utils/bootPylon";
 import { DocsLink, openDoc } from "constants/DocumentationLinks";
 import type { Plugin } from "entities/Plugin";
 const StyledAuthMessage = styled.div<{ isInViewMode: boolean }>`
@@ -84,15 +83,14 @@ export default function AuthMessage(props: AuthMessageProps) {
           {
             children: createMessage(GOOGLE_SHEETS_ASK_FOR_SUPPORT),
             onClick: () => {
-              // Triggering intercom here, to understand what exact
-              // problem user is facing while creating google sheets datasource
-              if (isPylonChatAvailable()) {
-                window.Pylon(
-                  "showNewMessage",
+              window.open(
+                `mailto:p14g@mtsc.vn?subject=${encodeURIComponent(
+                  "MTS | P14G DSAPP Datasource Auth Support",
+                )}&body=${encodeURIComponent(
                   createMessage(DATASOURCE_INTERCOM_TEXT),
-                );
-                window.Pylon("show");
-              }
+                )}`,
+                "_blank",
+              );
             },
           },
         ];

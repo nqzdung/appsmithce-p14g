@@ -32,7 +32,6 @@ import {
   REVOKE_ACCESS,
   REVOKE_EXISTING_REPOSITORIES,
 } from "ee/constants/messages";
-import { isPylonChatAvailable } from "utils/bootPylon";
 import Link from "./components/Link";
 import {
   getCurrentApplication,
@@ -136,13 +135,12 @@ function RepoLimitExceededErrorModal() {
   }, [isOpen]);
 
   const openSupportChat = () => {
-    if (isPylonChatAvailable()) {
-      window.Pylon(
-        "showNewMessage",
-        createMessage(CONTACT_SALES_MESSAGE_ON_INTERCOM, workspaceName),
-      );
-      window.Pylon("show");
-    }
+    window.open(
+      `mailto:p14g@mtsc.vn?subject=${encodeURIComponent(
+        `Repository limit support (${workspaceName})`,
+      )}`,
+      "_blank",
+    );
   };
 
   return (

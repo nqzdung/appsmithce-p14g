@@ -151,18 +151,6 @@ function GitProtectedBranches() {
             {createMessage(LEARN_MORE)}
           </StyledLink>
         </SectionDesc>
-        {!isGitProtectedFeatureLicensed && (
-          <SectionDesc kind="body-m" renderAs="p">
-            To protect multiple branches, try{" "}
-            <StyledLink
-              kind="primary"
-              target="_blank"
-              to={enterprisePricingLink}
-            >
-              {createMessage(APPSMITH_ENTERPRISE)}
-            </StyledLink>
-          </SectionDesc>
-        )}
       </HeadContainer>
       <BodyContainer>
         <StyledSelect

@@ -232,9 +232,6 @@ function APIOrSaasPlugins(props: CreateAPIOrSaasPluginsProps) {
           rightSibling={isCreating && <Spinner className="cta" size={"sm"} />}
         />
       ))}
-      {!props.isIntegrationsEnabledForPaid && (
-        <PremiumDatasources plugins={props.upcomingIntegrations} />
-      )}
     </DatasourceContainer>
   );
 }
@@ -261,7 +258,6 @@ function CreateAPIOrSaasPlugins(props: CreateAPIOrSaasPluginsProps) {
   if (isAirgappedInstance && props.showSaasAPIs) return null;
 
   if (
-    props.upcomingIntegrations.length === 0 &&
     props.plugins.length === 0 &&
     !props.restAPIVisible &&
     !props.graphQLAPIVisible
@@ -279,20 +275,6 @@ function CreateAPIOrSaasPlugins(props: CreateAPIOrSaasPluginsProps) {
         </DatasourceSectionHeading>
         <APIOrSaasPlugins {...props} />
       </DatasourceSection>
-      {props.upcomingIntegrations.length > 0 &&
-      props.isIntegrationsEnabledForPaid ? (
-        <DatasourceSection id="upcoming-saas-integrations">
-          <DatasourceSectionHeading kind="heading-m">
-            {createMessage(UPCOMING_SAAS_INTEGRATIONS)}
-          </DatasourceSectionHeading>
-          <DatasourceContainer data-testid="upcoming-datasource-card-container">
-            <PremiumDatasources
-              isIntegrationsEnabledForPaid
-              plugins={props.upcomingIntegrations}
-            />
-          </DatasourceContainer>
-        </DatasourceSection>
-      ) : null}
     </>
   );
 }

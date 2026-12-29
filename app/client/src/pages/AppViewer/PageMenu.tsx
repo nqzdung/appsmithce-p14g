@@ -7,7 +7,6 @@ import classNames from "classnames";
 import PrimaryCTA from "./PrimaryCTA";
 import { getCurrentWorkspaceId } from "ee/selectors/selectedWorkspaceSelectors";
 import { getSelectedAppTheme } from "selectors/appThemingSelectors";
-import BrandingBadge from "./BrandingBadgeMobile";
 import { getAppViewHeaderHeight } from "selectors/appViewSelectors";
 import { useOnClickOutside } from "utils/hooks/useOnClickOutside";
 import { useHref } from "pages/Editor/utils";
@@ -21,7 +20,6 @@ import { PageMenuContainer, StyledNavLink } from "./PageMenu.styled";
 import { StyledCtaContainer } from "./Navigation/Sidebar.styled";
 import ShareButton from "./Navigation/components/ShareButton";
 import BackToAppsButton from "./Navigation/components/BackToAppsButton";
-import { getHideWatermark } from "ee/selectors/organizationSelectors";
 
 interface NavigationProps {
   isOpen?: boolean;
@@ -41,7 +39,6 @@ export function PageMenu(props: NavigationProps) {
   const workspaceID = useSelector(getCurrentWorkspaceId);
   const headerHeight = useSelector(getAppViewHeaderHeight);
   const [query, setQuery] = useState("");
-  const hideWatermark = useSelector(getHideWatermark);
   const navColorStyle =
     application?.applicationDetail?.navigationSetting?.colorStyle ||
     NAVIGATION_SETTINGS.COLOR_STYLE.LIGHT;
@@ -145,17 +142,6 @@ export function PageMenu(props: NavigationProps) {
                 currentApplicationDetails={application}
                 insideSidebar
               />
-
-              {!hideWatermark && (
-                <a
-                  className="flex mt-2 hover:no-underline"
-                  href="https://appsmith.com"
-                  rel="noreferrer"
-                  target="_blank"
-                >
-                  <BrandingBadge />
-                </a>
-              )}
             </StyledCtaContainer>
           )}
         </div>

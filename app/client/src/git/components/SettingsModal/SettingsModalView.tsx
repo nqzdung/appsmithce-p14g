@@ -86,14 +86,6 @@ function SettingsModalView({
                 {createMessage(BRANCH)}
               </Tab>
             )}
-            {showCDTab && (
-              <Tab
-                data-testid={"t--git-settings-tab-cd"}
-                value={GitSettingsTab.ContinuousDelivery}
-              >
-                {createMessage(CONTINUOUS_DELIVERY)}
-              </Tab>
-            )}
           </TabsList>
         </Tabs>
         <ModalBody>

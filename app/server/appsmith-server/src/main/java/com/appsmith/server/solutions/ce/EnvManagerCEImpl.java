@@ -1375,9 +1375,9 @@ public class EnvManagerCEImpl implements EnvManagerCE {
                     SimpleMailMessage message = new SimpleMailMessage();
                     message.setFrom(requestDTO.getFromEmail());
                     message.setTo(user.getEmail());
-                    message.setSubject("Test email from Appsmith");
+                    message.setSubject("Test email from MTS | P14G DSAPP");
                     message.setText(
-                            "This is a test email from Appsmith, initiated from Admin Settings page. If you are seeing this, your email configuration is working!\n");
+                            "This is a test email from MTS | P14G DSAPP, initiated from Admin Settings page. If you are seeing this, your email configuration is working!\n");
 
                     try {
                         mailSender.testConnection();

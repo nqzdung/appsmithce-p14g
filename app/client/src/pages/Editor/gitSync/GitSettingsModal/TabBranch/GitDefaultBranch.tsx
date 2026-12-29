@@ -93,19 +93,6 @@ function GitDefaultBranch() {
         <SectionDesc kind="body-m" renderAs="p">
           {createMessage(DEFAULT_BRANCH_DESC)}
         </SectionDesc>
-        {!isGitProtectedFeatureLicensed && (
-          <SectionDesc kind="body-m" renderAs="p">
-            To change your default branch, try{" "}
-            <Link
-              kind="primary"
-              style={{ display: "inline-flex" }}
-              target="_blank"
-              to={enterprisePricingLink}
-            >
-              {createMessage(APPSMITH_ENTERPRISE)}
-            </Link>
-          </SectionDesc>
-        )}
       </HeadContainer>
       <BodyContainer>
         <StyledSelect

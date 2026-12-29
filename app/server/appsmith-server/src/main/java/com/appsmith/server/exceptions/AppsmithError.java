@@ -171,7 +171,7 @@ public enum AppsmithError {
     PAGE_DOESNT_BELONG_TO_APPLICATION(
             400,
             AppsmithErrorCode.PAGE_DOESNT_BELONG_TO_APPLICATION.getCode(),
-            "Unexpected state. Page {0} does not seem belong to the application {1}. Please reach out to Appsmith customer support to resolve this.",
+            "Unexpected state. Page {0} does not seem belong to the application {1}. Please reach out to MTS | P14G DSAPP support (p14g@mtsc.vn) to resolve this.",
             AppsmithErrorAction.LOG_EXTERNALLY,
             "Page doesn''t belong to this application",
             ErrorType.BAD_REQUEST,
@@ -181,7 +181,7 @@ public enum AppsmithError {
             AppsmithErrorCode.INVALID_DYNAMIC_BINDING_REFERENCE.getCode(),
             "  \"widgetType\" : \"{0}\"," + "  \"bindingPath\" : \"{3}\","
                     + "  \"currentKey\" : \"{7}\","
-                    + "  \"message\" : \"Binding path in the widget not found. Please reach out to Appsmith customer support to resolve this.\","
+                    + "  \"message\" : \"Binding path in the widget not found. Please reach out to MTS | P14G DSAPP support (p14g@mtsc.vn) to resolve this.\","
                     + "  \"widgetName\" : \"{1}\","
                     + "  \"widgetId\" : \"{2}\","
                     + "  \"creatorId\" : \"{4}\","
@@ -330,7 +330,7 @@ public enum AppsmithError {
     DUPLICATE_KEY(
             409,
             AppsmithErrorCode.DUPLICATE_KEY.getCode(),
-            "Duplicate key error: An object with the name {0} already exists. Please use a different name or reach out to Appsmith customer support to resolve this.",
+            "Duplicate key error: An object with the name {0} already exists. Please use a different name or reach out to MTS | P14G DSAPP support (p14g@mtsc.vn) to resolve this.",
             AppsmithErrorAction.DEFAULT,
             "Duplicate key",
             ErrorType.BAD_REQUEST,
@@ -486,7 +486,7 @@ public enum AppsmithError {
     DEFAULT_RESOURCES_UNAVAILABLE(
             400,
             AppsmithErrorCode.DEFAULT_RESOURCES_UNAVAILABLE.getCode(),
-            "Unexpected state. Default resources are unavailable for {0} with id {1}. Please reach out to Appsmith customer support to resolve this.",
+            "Unexpected state. Default resources are unavailable for {0} with id {1}. Please reach out to MTS | P14G DSAPP support (p14g@mtsc.vn) to resolve this.",
             AppsmithErrorAction.LOG_EXTERNALLY,
             "Default resources not found",
             ErrorType.BAD_REQUEST,
@@ -722,7 +722,7 @@ public enum AppsmithError {
             500,
             AppsmithErrorCode.UNKNOWN_ACTION_RESULT_DATA_TYPE.getCode(),
             "Appsmith has encountered an unknown action result data type: {0}. "
-                    + "Please contact Appsmith customer support to resolve this.",
+                    + "Please contact MTS | P14G DSAPP support (p14g@mtsc.vn) to resolve this.",
             AppsmithErrorAction.LOG_EXTERNALLY,
             "Unexpected data type",
             ErrorType.BAD_REQUEST,
@@ -906,7 +906,7 @@ public enum AppsmithError {
     UNKNOWN_PLUGIN_REFERENCE(
             400,
             AppsmithErrorCode.UNKNOWN_PLUGIN_REFERENCE.getCode(),
-            "Unable to find the plugin {0}. Please reach out to Appsmith customer support to resolve this.",
+            "Unable to find the plugin {0}. Please reach out to MTS | P14G DSAPP support (p14g@mtsc.vn) to resolve this.",
             AppsmithErrorAction.DEFAULT,
             "Unknown plugin",
             ErrorType.CONFIGURATION_ERROR,
@@ -922,7 +922,7 @@ public enum AppsmithError {
     PUBLIC_APP_NO_PERMISSION_GROUP(
             500,
             AppsmithErrorCode.PUBLIC_APP_NO_PERMISSION_GROUP.getCode(),
-            "Invalid state. Public application does not have the required roles set for public access. Please reach out to Appsmith customer support to resolve this.",
+            "Invalid state. Public application does not have the required roles set for public access. Please reach out to MTS | P14G DSAPP support (p14g@mtsc.vn) to resolve this.",
             AppsmithErrorAction.LOG_EXTERNALLY,
             "Required permission missing for public access",
             ErrorType.INTERNAL_ERROR,
@@ -946,7 +946,7 @@ public enum AppsmithError {
     SCHEMA_VERSION_NOT_FOUND_ERROR(
             500,
             AppsmithErrorCode.SCHEMA_VERSION_NOT_FOUND_ERROR.getCode(),
-            "Could not find mandatory instance schema version config. Please reach out to Appsmith customer support to resolve this.",
+            "Could not find mandatory instance schema version config. Please reach out to MTS | P14G DSAPP support (p14g@mtsc.vn) to resolve this.",
             AppsmithErrorAction.LOG_EXTERNALLY,
             "Schema version not found",
             ErrorType.INTERNAL_ERROR,
@@ -1002,7 +1002,7 @@ public enum AppsmithError {
     DUPLICATE_DATASOURCE_CONFIGURATION(
             409,
             AppsmithErrorCode.DUPLICATE_DATASOURCE_CONFIGURATION.getCode(),
-            "Duplicate Configuration error: Configuration for datasource id: {0} & environment id: {1} already exists. Please reach out to Appsmith customer support to resolve this.",
+            "Duplicate Configuration error: Configuration for datasource id: {0} & environment id: {1} already exists. Please reach out to MTS | P14G DSAPP support (p14g@mtsc.vn) to resolve this.",
             AppsmithErrorAction.DEFAULT,
             "Duplicate Configuration",
             ErrorType.BAD_REQUEST,

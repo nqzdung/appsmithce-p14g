@@ -23,7 +23,6 @@ import {
   REVOKE_EXISTING_REPOSITORIES,
 } from "ee/constants/messages";
 import AnalyticsUtil from "ee/utils/AnalyticsUtil";
-import { isPylonChatAvailable } from "utils/bootPylon";
 import { noop } from "lodash";
 import type {
   GitApplicationArtifact,
@@ -117,17 +116,12 @@ function RepoLimitErrorModalView({
     () => [
       {
         onClick: () => {
-          AnalyticsUtil.logEvent("GS_CONTACT_SALES_CLICK", {
-            source: "REPO_LIMIT_EXCEEDED_ERROR_MODAL",
-          });
-
-          if (isPylonChatAvailable()) {
-            window.Pylon(
-              "showNewMessage",
-              createMessage(CONTACT_SALES_MESSAGE_ON_INTERCOM, workspaceName),
-            );
-            window.Pylon("show");
-          }
+          window.open(
+            `mailto:p14g@mtsc.vn?subject=${encodeURIComponent(
+              `Repository limit support (${workspaceName})`,
+            )}`,
+            "_blank",
+          );
         },
         children: createMessage(CONTACT_SUPPORT),
       },

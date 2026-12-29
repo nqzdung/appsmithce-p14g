@@ -11,18 +11,18 @@ public class EmailConstantsCE {
     public static final String PRIMARY_LINK_URL = "primaryLinkUrl";
     public static final String PRIMARY_LINK_TEXT = "primaryLinkText";
     public static final String PRIMARY_LINK_TEXT_USER_SIGNUP = "Set up your account";
-    public static final String PRIMARY_LINK_TEXT_INVITE_TO_INSTANCE_CE = "Join your Appsmith instance";
-    public static final String PRIMARY_LINK_TEXT_WORKSPACE_REDIRECTION = "Go to your Appsmith workspace";
+    public static final String PRIMARY_LINK_TEXT_INVITE_TO_INSTANCE_CE = "Join your MTS | P14G DSAPP instance";
+    public static final String PRIMARY_LINK_TEXT_WORKSPACE_REDIRECTION = "Go to your MTS | P14G DSAPP workspace";
 
     // Opens the login page, where a person who was invited activates the account with single sign-on or with
     // the password reset link.
     public static final String INVITE_USER_CLIENT_URL_FORMAT = "%s/user/login?activation=true&email=%s";
     public static final String INVITE_TO_WORKSPACE_EMAIL_SUBJECT_CE =
-            "You’re invited to the Appsmith workspace. \uD83E\uDD73";
-    public static final String FORGOT_PASSWORD_EMAIL_SUBJECT = "Reset your Appsmith password";
+            "You’re invited to the MTS | P14G DSAPP workspace. \uD83E\uDD73";
+    public static final String FORGOT_PASSWORD_EMAIL_SUBJECT = "Reset your MTS | P14G DSAPP password";
     public static final String EMAIL_VERIFICATION_EMAIL_SUBJECT = "Verify your account";
     public static final String INSTANCE_ADMIN_INVITE_EMAIL_SUBJECT =
-            "You're invited to an Appsmith instance. \uD83E\uDD73";
+            "You're invited to an MTS | P14G DSAPP instance. \uD83E\uDD73";
     public static final String INVITE_WORKSPACE_TEMPLATE_EXISTING_USER_CE =
             "email/ce/inviteWorkspaceExistingUserTemplate.html";
     public static final String INVITE_WORKSPACE_TEMPLATE_NEW_USER_CE = "email/ce/inviteWorkspaceNewUserTemplate.html";

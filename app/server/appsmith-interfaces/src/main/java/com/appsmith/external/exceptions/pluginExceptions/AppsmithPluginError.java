@@ -83,7 +83,7 @@ public enum AppsmithPluginError implements BasePluginError {
     PLUGIN_DATASOURCE_TEST_GENERIC_ERROR(
             500,
             AppsmithPluginErrorCode.PLUGIN_DATASOURCE_TEST_GENERIC_ERROR.getCode(),
-            "Plugin failed to test with the given configuration. Please reach out to Appsmith customer support to report this",
+            "Plugin failed to test with the given configuration. Please reach out to MTS | P14G DSAPP support (p14g@mtsc.vn) to report this",
             AppsmithErrorAction.LOG_EXTERNALLY,
             "Datasource configuration is invalid",
             ErrorType.INTERNAL_ERROR,
@@ -137,7 +137,7 @@ public enum AppsmithPluginError implements BasePluginError {
     PLUGIN_UQI_WHERE_CONDITION_UNKNOWN(
             500,
             AppsmithPluginErrorCode.PLUGIN_UQI_WHERE_CONDITION_UNKNOWN.getCode(),
-            "{0} is not a known conditional operator. Please reach out to Appsmith customer support to report this",
+            "{0} is not a known conditional operator. Please reach out to MTS | P14G DSAPP support (p14g@mtsc.vn) to report this",
             AppsmithErrorAction.LOG_EXTERNALLY,
             "Where condition could not be parsed",
             ErrorType.INTERNAL_ERROR,
@@ -194,7 +194,7 @@ public enum AppsmithPluginError implements BasePluginError {
     PLUGIN_DATASOURCE_RATE_LIMIT_ERROR(
             429,
             AppsmithPluginErrorCode.PLUGIN_RATE_LIMIT_ERROR.getCode(),
-            "Rate limit reached for Appsmith AI. Please contact support@appsmith.com to increase this limit.",
+            "Rate limit reached for AI service. Please contact p14g@mtsc.vn to increase this limit.",
             AppsmithErrorAction.DEFAULT,
             "Datasource rate limit error",
             ErrorType.RATE_LIMIT_ERROR,

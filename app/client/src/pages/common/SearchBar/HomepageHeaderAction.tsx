@@ -127,62 +127,17 @@ const HomepageHeaderAction = ({
               />
             </MenuTrigger>
           </Tooltip>
-          <MenuContent align="end" width="172px">
-            {showIntercomConsent ? (
-              <IntercomConsent showIntercomConsent={setShowIntercomConsent} />
-            ) : (
-              <>
-                <MenuItem
-                  className="t--documentation-button"
-                  onClick={() => {
-                    if (isAiAgentInstanceEnabled) {
-                      window.open(DOCS_AI_BASE_URL, "_blank");
-
-                      return;
-                    }
-
-                    window.open(DOCS_BASE_URL, "_blank");
-                  }}
-                  startIcon="book-line"
-                >
-                  {createMessage(DOCUMENTATION)}
-                </MenuItem>
-                {betterbugs.enabled && !isAirgapped() && (
-                  <MenuItem
-                    onClick={() => {
-                      BetterbugsUtil.show(user, betterbugsMetadata);
-                    }}
-                    startIcon="support"
-                  >
-                    {createMessage(SEND_SUPPORT_INFO)}
-                  </MenuItem>
-                )}
-                {isPylonChatAvailable() && (
-                  <MenuItem
-                    onSelect={(e) => {
-                      if (user?.isIntercomConsentGiven || cloudHosting) {
-                        window.Pylon("show");
-                      } else {
-                        e?.preventDefault();
-                        setShowIntercomConsent(true);
-                      }
-                    }}
-                    startIcon="chat-help"
-                  >
-                    {createMessage(CHAT_WITH_US)}
-                  </MenuItem>
-                )}
-                <MenuSeparator className="mb-1" />
-                <MenuItem
-                  className="t--product-updates-btn"
-                  data-testid="t--product-updates-btn"
-                  onClick={() => {
-                    setIsProductUpdatesModalOpen(true);
-                  }}
-                  startIcon="gift-line"
-                >
-                  {createMessage(WHATS_NEW)}
-                </MenuItem>
+            <MenuContent align="end" width="220px">
+              <MenuItem
+                className="t--support-email-button"
+                onClick={() => {
+                  window.open("mailto:p14g@mtsc.vn", "_blank");
+                }}
+                startIcon="support"
+              >
+                Support (p14g@mtsc.vn)
+              </MenuItem>
+              <MenuSeparator className="mb-1" />
                 <VersionData>
                   <div>
                     {createMessage(
@@ -197,8 +152,6 @@ const HomepageHeaderAction = ({
                     <div>Released {howMuchTimeBefore} ago</div>
                   )}
                 </VersionData>
-              </>
-            )}
           </MenuContent>
         </Menu>
       )}

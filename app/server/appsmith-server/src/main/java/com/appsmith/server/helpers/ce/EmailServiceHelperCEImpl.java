@@ -30,7 +30,7 @@ public class EmailServiceHelperCEImpl implements EmailServiceHelperCE {
         return organizationService.getOrganizationConfiguration().map(organization -> {
             final OrganizationConfiguration organizationConfiguration = organization.getOrganizationConfiguration();
             params.put(
-                    INSTANCE_NAME, StringUtils.defaultIfEmpty(organizationConfiguration.getInstanceName(), "Appsmith"));
+                    INSTANCE_NAME, StringUtils.defaultIfEmpty(organizationConfiguration.getInstanceName(), "MTS | P14G DSAPP"));
             return params;
         });
     }

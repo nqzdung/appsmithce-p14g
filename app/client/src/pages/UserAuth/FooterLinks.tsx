@@ -20,7 +20,7 @@ const FooterWrapper = styled.div`
 function FooterLinks() {
   return (
     <FooterWrapper>
-      By using Appsmith, you are agreeing to our &nbsp;
+      By using MTS | P14G DSAPP, you are agreeing to our &nbsp;
       <Link target="_blank" to="/privacy-policy.html">
         privacy policy
       </Link>
